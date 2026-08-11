@@ -1,0 +1,64 @@
+name: 파일럿 피드백
+description: 소상공인 AI 프롬프트 빌더를 사용한 뒤 익명 피드백을 남깁니다.
+title: "[파일럿 피드백] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        피드백 감사합니다. 고객 이름, 전화번호, 주소, 주문번호, 결제 정보, API 키, 비공개 매출 자료를 작성하지 마세요.
+
+  - type: dropdown
+    id: role
+    attributes:
+      label: 사용한 사람의 역할
+      options:
+        - 소상공인
+        - 강사 또는 교육 운영자
+        - 개발자
+        - 기타
+    validations:
+      required: true
+
+  - type: dropdown
+    id: content-type
+    attributes:
+      label: 시험한 콘텐츠 유형
+      options:
+        - social (SNS 게시물)
+        - review (리뷰 답변)
+        - product (상품·서비스 소개)
+        - 여러 유형
+    validations:
+      required: true
+
+  - type: textarea
+    id: scenario
+    attributes:
+      label: 사용 상황
+      description: "업종과 목표를 일반화해 적어 주세요. 예: 동네 카페의 계절 메뉴 SNS 게시물"
+      placeholder: "예: 공방의 신상품 소개문 초안"
+    validations:
+      required: true
+
+  - type: textarea
+    id: helpful
+    attributes:
+      label: 도움이 된 점
+      placeholder: "예: 사실 확인 항목이 있어 게시 전 검토에 도움이 됐습니다."
+
+  - type: textarea
+    id: improvement
+    attributes:
+      label: 개선이 필요한 점
+      description: "어려웠던 입력 항목, 부족한 콘텐츠 유형, 오류 메시지 등을 적어 주세요."
+      placeholder: "예: 리뷰 답변에 칭찬/불만 구분이 있으면 좋겠습니다."
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: 개인정보 확인
+      options:
+        - label: 고객 개인정보, API 키, 비공개 사업자료를 포함하지 않았습니다.
+          required: true

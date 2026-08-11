@@ -71,6 +71,12 @@ python3 -m unittest discover -s tests -v
 
 자세한 보안 신고 및 개인정보 원칙은 [SECURITY.md](SECURITY.md)를 참고하세요.
 
+## 파일럿 참여
+
+실제 교육·상담 상황에서 10분 동안 도구를 시험해 보고 싶다면 [PILOT.md](PILOT.md)를 따라 해 보세요. 개선 의견은 GitHub의 **Issues → New issue → 파일럿 피드백** 양식으로 남길 수 있습니다. 개인정보·API 키·비공개 사업자료는 이슈에 작성하지 마세요.
+
+변경 이력은 [CHANGELOG.md](CHANGELOG.md)에서 확인할 수 있습니다.
+
 ## 라이선스
 
 이 프로젝트는 [Apache License 2.0](LICENSE)으로 배포됩니다. 재사용·수정·배포 시 라이선스와 저작권 고지를 유지해야 합니다.
