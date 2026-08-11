@@ -23,6 +23,36 @@
 4. 결과를 그대로 게시하지 말고, 사실·가격·연락처·표현을 검토합니다.
 5. `worksheets/`의 체크리스트로 결과를 점검합니다.
 
+## 실행 가능한 프롬프트 빌더
+
+`tools/prompt_builder.py`는 JSON 입력을 받아 SNS 게시물, 리뷰 답변, 상품·서비스 소개용 프롬프트를 생성하는 **오프라인 도구**입니다. API 키나 외부 서비스 계정이 필요하지 않습니다.
+
+```bash
+python3 tools/prompt_builder.py --input examples/sample-business.json
+```
+
+입력 JSON에는 아래 7개 항목이 필요합니다.
+
+```json
+{
+  "content_type": "social",
+  "business_type": "동네 카페",
+  "offer": "여름 한정 자몽 아이스티",
+  "audience": "근처 직장인",
+  "goal": "매장 방문 유도",
+  "tone": "차분하고 산뜻한",
+  "facts": "한정 메뉴, 얼음이 들어간 차 음료"
+}
+```
+
+`content_type`에는 `social`, `review`, `product`를 사용할 수 있습니다. 입력 파일에는 고객 이름, 전화번호, 주문번호, API 키 같은 민감한 정보를 넣지 마세요.
+
+### 테스트 실행
+
+```bash
+python3 -m unittest discover -s tests -v
+```
+
 ## 폴더 안내
 
 | 폴더 | 내용 |
